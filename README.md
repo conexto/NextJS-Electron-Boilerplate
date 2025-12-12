@@ -13,15 +13,6 @@
   <a href="#-license">License</a>
 </h6>
 
-<p align="center">
-	<a href="https://github.com/darkguy10/NextJS-Electron-Boilerplate/stargazers">
-		<img alt="Stargazers" src="https://img.shields.io/github/stars/darkguy10/NextJS-Electron-Boilerplate?style=for-the-badge&logo=starship&color=C9CBFF&logoColor=D9E0EE&labelColor=302D41"></a>
-	<a href="https://github.com/DarkGuy10/NextJS-Electron-Boilerplate/issues">
-		<img src="https://img.shields.io/github/issues/DarkGuy10/NextJS-Electron-Boilerplate?colorA=1e1e28&colorB=bee4ed&logoColor=D9E0EE&logo=gitbook&style=for-the-badge"></a>
-  <a href="https://github.com/darkguy10/NextJS-Electron-Boilerplate/releases/latest">
-  	<img alt="Releases" src="https://img.shields.io/github/release/darkguy10/NextJS-Electron-Boilerplate?style=for-the-badge&logo=github&color=F2CDCD&logoColor=D9E0EE&labelColor=302D41"/></a>
-</p>
-
 &nbsp;
 
 <p align="center">
